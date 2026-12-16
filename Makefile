@@ -1,6 +1,6 @@
 CC = gcc
-CFLAGS = -std=c99 -pedantic -Wall -Wextra -Werror -O2
-LDFLAGS = -lwayland-client
+CFLAGS = -std=c99 -pedantic -Wall -Wextra -Werror -Os -fno-asynchronous-unwind-tables -ffunction-sections -fdata-sections
+LDFLAGS = -Wl,--gc-sections -lwayland-client
 PREFIX = $(HOME)/.local
 WL_PROTO_DIR = /usr/share/wayland-protocols/stable
 
